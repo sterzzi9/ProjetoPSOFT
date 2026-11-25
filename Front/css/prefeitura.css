@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 80px;  
+    padding-bottom: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 80px;
+    padding: 10px 4vw;
+    margin: 0;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    display: flex;
+    align-items: center;
+    padding-left: 2vw;
+    color: #33246A;
+    font-size: clamp(1.1rem, 2.2vw, 1.8rem);
+}
+
+img {
+    width: auto;
+    height: clamp(45px, 7vh, 70px);
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.purple {
+    background-color: #33246A;
+    min-height: 81.9vh;
+    width: 94%;
+    max-width: 1200px;
+    border-radius: 16px;
+    color: white;
+    margin: 20px auto;
+    padding: clamp(16px, 3vw, 32px);
+}
+
+.purple h2 {
+    font-size: clamp(1.25rem, 2.5vw, 2rem);
+    margin-top: 0;
+}
+
+footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    color: white;
+    width: 100%;
+    min-height: 50px;
+    padding: 8px 16px;
+    margin: 0;
+    font-size: clamp(0.8rem, 1.5vw, 1rem);
+    text-align: center;
+}
+
+.btn-concluir{
+    background-color: white;
+    border: none;
+    border-radius: 1vh;
+    height: 4vh;
+    margin-left: 2vh;
+    box-shadow: 3px 3px 3px 1px black;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding-top: 70px;
+        padding-bottom: 45px;
+    }
+
+    header {
+        min-height: 70px;
+        padding: 8px 12px;
+    }
+
+    header h1 {
+        padding-left: 10px;
+    }
+
+    .purple {
+        width: 92%;
+        border-radius: 12px;
+    }
+
+    footer {
+        min-height: 45px;
+    }
+}
